@@ -14,8 +14,8 @@ android {
         applicationId = "io.nbhg.fma"
         minSdk = 21
         targetSdk = 34
-        versionCode = 10
-        versionName = "1.3.1-amap"
+        versionCode = 11
+        versionName = "1.3.2-altitude"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         ndk {
